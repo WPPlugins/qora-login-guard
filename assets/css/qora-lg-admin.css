@@ -1,0 +1,300 @@
+/* Qora Login Guard Admin Styles — scoped with body for higher specificity over wp-admin defaults */
+
+body .qora-lg-wrap .qora-lg-header-title {
+	display: inline-flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+body .qora-lg-wrap .qora-lg-shield-icon {
+	font-size: 26px;
+	width: 26px;
+	height: 26px;
+	color: #d4af37;
+}
+
+body .qora-lg-wrap .qora-lg-badge {
+	font-size: 12px;
+	background: #212121;
+	color: #d4af37;
+	border: 1px solid #d4af37;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+body .qora-lg-wrap .qora-lg-btn-gold,
+body .qora-lg-promo-notice .qora-lg-btn-gold {
+	background: #d4af37;
+	border-color: #b89528;
+	color: #ffffff;
+	font-weight: 700;
+}
+
+body .qora-lg-wrap .qora-lg-btn-gold:hover,
+body .qora-lg-wrap .qora-lg-btn-gold:focus,
+body .qora-lg-promo-notice .qora-lg-btn-gold:hover,
+body .qora-lg-promo-notice .qora-lg-btn-gold:focus {
+	background: #c29d2c;
+	border-color: #a3821f;
+	color: #ffffff;
+}
+
+body .qora-lg-wrap .qora-lg-btn-donate {
+	float: right;
+	margin-top: 8px;
+}
+
+body .qora-lg-wrap .qora-lg-btn-block {
+	display: block;
+	text-align: center;
+	padding: 6px 12px;
+}
+
+body .qora-lg-wrap .qora-lg-btn-danger {
+	color: #b91c1c;
+	border-color: #fca5a5;
+}
+
+body .qora-lg-wrap .qora-lg-btn-danger:hover,
+body .qora-lg-wrap .qora-lg-btn-danger:focus {
+	color: #991b1b;
+	border-color: #ef4444;
+	background: #fef2f2;
+}
+
+body .qora-lg-wrap .qora-lg-tabs {
+	margin-bottom: 18px;
+}
+
+body .qora-lg-wrap .qora-lg-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 20px;
+	flex-wrap: wrap;
+}
+
+body .qora-lg-wrap .qora-lg-main {
+	flex: 1 1 600px;
+	max-width: 860px;
+	min-width: 0;
+}
+
+body .qora-lg-wrap .qora-lg-card {
+	max-width: 100%;
+	padding: 16px 20px;
+	margin-bottom: 16px;
+}
+
+body .qora-lg-wrap .qora-lg-card h2 {
+	margin-top: 0;
+}
+
+body .qora-lg-wrap .qora-lg-card-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+body .qora-lg-wrap .qora-lg-provider-title {
+	margin: 0;
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+body .qora-lg-wrap .qora-lg-sidebar {
+	flex: 0 0 300px;
+	position: sticky;
+	top: 44px;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+body .qora-lg-wrap .qora-lg-promo-card {
+	padding: 18px;
+	background: #212121;
+	color: #f5f6f8;
+	border: 1px solid #d4af37;
+	border-radius: 10px;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+body .qora-lg-wrap .qora-lg-promo-pill {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 700;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #d4af37;
+	color: #212121;
+	margin-bottom: 10px;
+}
+
+body .qora-lg-wrap .qora-lg-promo-card h3 {
+	margin: 0 0 8px;
+	color: #d4af37;
+	font-size: 16px;
+	line-height: 1.3;
+}
+
+body .qora-lg-wrap .qora-lg-promo-card p {
+	margin: 0 0 12px;
+	color: #d1d5db;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+body .qora-lg-wrap .qora-lg-promo-card ul {
+	margin: 0 0 14px;
+	padding-left: 16px;
+	color: #e5e7eb;
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+body .qora-lg-wrap .qora-lg-donate-card {
+	padding: 16px;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+}
+
+body .qora-lg-wrap .qora-lg-donate-card h4 {
+	margin: 0 0 6px;
+	font-size: 14px;
+}
+
+body .qora-lg-wrap .qora-lg-donate-card p {
+	margin: 0 0 12px;
+	color: #4b5563;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+body .qora-lg-wrap .qora-lg-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+body .qora-lg-wrap .qora-lg-kpi-card {
+	margin: 0;
+	padding: 14px 16px;
+}
+
+body .qora-lg-wrap .qora-lg-kpi-label {
+	font-size: 12px;
+	color: #64748b;
+}
+
+body .qora-lg-wrap .qora-lg-kpi-val {
+	font-size: 24px;
+	font-weight: 700;
+}
+
+body .qora-lg-wrap .qora-lg-country-list {
+	max-height: 220px;
+	overflow-y: auto;
+	border: 1px solid #d1d5db;
+	border-radius: 4px;
+	padding: 8px 10px;
+	background: #ffffff;
+	max-width: 350px;
+}
+
+body .qora-lg-wrap .qora-lg-country-item {
+	display: block;
+	padding: 3px 0;
+}
+
+body .qora-lg-wrap .qora-lg-ip-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 8px;
+}
+
+body .qora-lg-wrap .qora-lg-flex-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+body .qora-lg-wrap .qora-lg-guide-modal {
+	display: none;
+	position: fixed;
+	inset: 0;
+	background: rgba(17, 24, 39, 0.65);
+	z-index: 100100;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+}
+
+body .qora-lg-wrap .qora-lg-guide-dialog {
+	background: #ffffff;
+	border-radius: 10px;
+	max-width: 560px;
+	width: 100%;
+	padding: 22px 24px;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+	position: relative;
+	border-top: 4px solid #d4af37;
+}
+
+body .qora-lg-wrap .qora-lg-guide-close {
+	position: absolute;
+	top: 12px;
+	right: 14px;
+	background: none;
+	border: none;
+	font-size: 22px;
+	cursor: pointer;
+	color: #6b7280;
+	line-height: 1;
+}
+
+body .qora-lg-wrap .qora-lg-sticky-save {
+	position: sticky;
+	bottom: 16px;
+	z-index: 90;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 14px;
+	margin: 4px 0 16px;
+	background: rgba(255, 255, 255, 0.94);
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+	backdrop-filter: blur(6px);
+}
+
+body .qora-lg-promo-notice {
+	border-left-color: #d4af37;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 10px 14px;
+}
+
+body .qora-lg-promo-notice .qora-lg-promo-badge {
+	background: #212121;
+	color: #d4af37;
+	font-weight: 800;
+	padding: 2px 8px;
+	border-radius: 4px;
+	font-size: 12px;
+}
